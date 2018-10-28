@@ -37,6 +37,25 @@ Fór yfir byrjun á forms í laravel ásamt validation á formi og byrjaði á f
 Fimmtudagstími
 Unnið í að fá form til þess að virka og inserta í database sem gekk. Form komið upp með validation sem kemur vel í veg fyrir sql injections.
 
+Vikan 15-19 Október
+
+Þriðjudagstími
+
+Byrjað að setja upp dynamic blog posta
+
+Fimmtudagstími
+Sett upp dynamic linka sem ég lenti í smá basli með því síðan renderar eftir routing.
+
+Vikan 22-26 Október
+
+Þriðjudagstími  
+Haldið áfram með linkana og bundið við database, sett upp wildcards þannig núna er hægt að klikka á linkana og sækja tilheyrandi blog færslu af gagnagrunninum.
+
+Fimmtudagstími
+Blog færslur sortaðar eftir nýjasta efst, date sótt úr database og notað date format í laravel til þess að birta rétt.
+
+
+
 
 
 
