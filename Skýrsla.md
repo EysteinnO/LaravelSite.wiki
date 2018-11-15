@@ -54,8 +54,12 @@ Haldið áfram með linkana og bundið við database, sett upp wildcards þannig
 Fimmtudagstími
 Blog færslur sortaðar eftir nýjasta efst, date sótt úr database og notað date format í laravel til þess að birta rétt.
 
+Vikan 12-16 Nóvember (vikan áður fór í að plana nýtt project og skoða api osfv)
 
+Þriðjudagstími
+Grunnur lagður að nýju verkefni sem verður gert að lokaverkefni. Skoðað API leiðir og skoðað hugmyndir varðandi hvort hægt væri að blanda SLQ + API saman, hafa SQL gagnvirkann þannig að hann sé uppfærður amk einusinni á dag.
 
-
+Fimmtudagstími
+Unnið að byggingu grunnsíðu fyrir verkefni, planað framhald. Búið til SQL db fyrir þetta verkefni og migration fyrir gögnin úr API. 
 
 
